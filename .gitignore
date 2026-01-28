@@ -1,0 +1,20 @@
+# Editor / Sistema
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporales / logs
+*.log
+*.tmp
+
+# Variables de entorno (si existieran)
+.env
+
+# Dependencias (si existieran)
+vendor/
+node_modules/
+
+# Cache / temporales
+cache/
+tmp/
